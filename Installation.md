@@ -29,11 +29,30 @@ This steps provide a basic setup for running either in productive environments o
         - `mail.user.displayName` can be choosen freely
         - `mail.user.password` is the password to the service account
         - `mail.recipient.address` is the address of the recipient of the redirected requests
-        - `mail.smtp` settings are dependend on your email provider/your email server, please look these up on the information website of your provider (e.g. [Gmail](https://www.digitalocean.com/community/tutorials/how-to-use-google-s-smtp-server) 
+        - `mail.smtp` settings are dependend on your email provider/your email server, please look these up on the information website of your provider (e.g. [Gmail](https://www.digitalocean.com/community/tutorials/how-to-use-google-s-smtp-server) )
     - set server settings and Certificate for HTTPS:
         - `server.port` sets the port of the endpoint, it needs to be unoccupied for the application to start
         - the properties `server.ssl.certificate` and `server.ssl.certificate-private-key` are for encrypting traffic with the server:
             - if available use a certificate for your domain and add the paths to the files here.
             - if not generate a so called "self-signed" certificate with the Makefile target `sslCertificate`
+
+## Developement Setup
+
+The development infrastructure is designed for Linux systems only.
+
+Requirements:
+    - Make
+    - Docker with docker compose
+
+
+
+1. Clone the repository onto your local machine 
+
+2. Start the smtp4dev server via docker compose
+
+3. Copy the `dev.application.properties` into the `application.properties` inside the config directory
+
+4. Run `./gradlew bootRun` to start up the application
+
 
 
