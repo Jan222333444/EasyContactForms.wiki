@@ -9,3 +9,5 @@ It supports basic commands like reloading the application context of the server 
 |reloadspring| v1.1.0-gamma | restart spring application |
 |reloads| v1.1.0-gamma | executes reloadplugins and reloadspring |
 |shutdown| v1.1.0-gamma | executes stop after 10 seconds |
+|shutdown now | v1.1.0-gamma | alias for stop |
+|shutdown <seconds> | v1.1.0-gamma | shutdown after x seconds |
