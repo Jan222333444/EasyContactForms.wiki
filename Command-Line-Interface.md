@@ -11,3 +11,16 @@ It supports basic commands like reloading the application context of the server 
 |shutdown| v1.1.0-gamma | executes stop after 10 seconds |
 |shutdown now | v1.1.0-gamma | alias for stop |
 |shutdown \<seconds\> | v1.1.0-gamma | shutdown after x seconds |
+
+## Add a command via plugin
+To add a command implement the `onCommand` method of the plugin interface.
+Return `true` if the plugin could process the command (no matter if everything went ok or not) otherwise return `false`.
+To control when the `onCommand` is executed change the priority of the plugin in the interface between `PluginPriority.LOWEST` and `PluginPriority.HIGHEST`.
+
+|Priorities|
+|----------|
+|`PluginPriority.LOWEST`|
+|`PluginPriority.LOW`|
+|`PluginPriority.MIDDLE`|
+|`PluginPriority.HIGH`|
+|`PluginPriority.HIGHEST`|
